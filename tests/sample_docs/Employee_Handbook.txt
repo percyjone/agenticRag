@@ -1,0 +1,52 @@
+Employee Handbook
+Effective Date: January 1, 2025
+Version: 3.0
+Department: HR
+
+1. Company Overview
+   Welcome to our organization. We are committed to fostering a diverse, inclusive,
+   and productive work environment. Our core values are integrity, innovation,
+   collaboration, and excellence.
+
+2. Working Hours
+   2.1 Standard working hours: 9:00 AM to 6:00 PM, Monday through Friday.
+   2.2 Flexible work arrangements are available subject to manager approval.
+   2.3 Lunch break: 1 hour, typically between 12:00 PM and 2:00 PM.
+   2.4 Two 15-minute coffee breaks per day.
+
+3. Code of Conduct
+   3.1 Treat all colleagues with respect and dignity.
+   3.2 Maintain confidentiality of company information.
+   3.3 Avoid conflicts of interest.
+   3.4 Comply with all applicable laws and regulations.
+   3.5 Report any violations to HR or through the ethics hotline.
+
+4. Performance Management
+   4.1 Annual performance review in December.
+   4.2 Mid-year review in June.
+   4.3 Quarterly check-ins with manager.
+   4.4 Performance ratings: Outstanding, Exceeds Expectations, Meets Expectations,
+       Needs Improvement, Unsatisfactory.
+
+5. Compensation
+   5.1 Salary paid on the last working day of each month.
+   5.2 Annual bonus based on company and individual performance.
+   5.3 Stock options available for eligible employees.
+
+6. Benefits
+   6.1 Health insurance coverage from day 1 of employment.
+   6.2 Dental and vision coverage included.
+   6.3 Life insurance: 3x annual salary.
+   6.4 Retirement plan with company match up to 5%.
+
+7. Remote Work
+   7.1 Remote work up to 2 days per week is permitted.
+   7.2 Fully remote arrangements require manager and HR approval.
+   7.3 Remote workers must maintain a stable internet connection.
+   7.4 Company equipment must be used for all work activities.
+
+8. Notice Period
+   8.1 Probation period: 3 months.
+   8.2 Notice period during probation: 1 week.
+   8.3 Notice period after confirmation: 60 days.
+   8.4 Garden leave may be applied at company discretion.

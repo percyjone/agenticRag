@@ -1,0 +1,29 @@
+Leave Policy
+Effective Date: January 1, 2025
+Version: 1.0
+Department: HR
+
+1. Leave Types
+   1.1 Casual Leave: 12 days per calendar year. Must be approved 2 days in advance.
+   1.2 Sick Leave: 10 days per calendar year. Medical certificate required for absences > 2 days.
+   1.3 Annual Leave: 20 days per calendar year. Must be approved 7 days in advance.
+   1.4 Maternity Leave: 26 weeks as per government regulations.
+   1.5 Paternity Leave: 2 weeks.
+
+2. Approval Process
+   - Leave requests must be submitted through the HR portal.
+   - Reporting manager approval is required for all leaves.
+   - Leaves exceeding 5 consecutive days require additional HR approval.
+
+3. Carry Forward
+   - Annual Leave: Maximum 10 days can be carried forward to next year.
+   - Casual Leave: No carry forward. Use it or lose it.
+   - Sick Leave: No carry forward.
+
+4. Leave Without Pay
+   - If all leave balances are exhausted, employees may request Leave Without Pay (LWP).
+   - LWP requires special approval from department head and HR.
+
+5. Holidays
+   - The company observes 10 public holidays per year as per the holiday calendar.
+   - Employees working on public holidays are eligible for compensatory off.

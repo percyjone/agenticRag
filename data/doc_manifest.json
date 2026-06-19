@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "Employee_Handbook.txt",
+    "doc_type": "HR Policy",
+    "page_count": 1,
+    "storage_path": "vectorless",
+    "department": "HR Policy"
+  },
+  {
+    "filename": "IT_Security_Policy.txt",
+    "doc_type": "HR Policy",
+    "page_count": 1,
+    "storage_path": "vectorless",
+    "department": "HR Policy"
+  },
+  {
+    "filename": "Leave_Policy.txt",
+    "doc_type": "HR Policy",
+    "page_count": 1,
+    "storage_path": "vectorless",
+    "department": "HR Policy"
+  },
+  {
+    "filename": "Travel_Policy.txt",
+    "doc_type": "HR Policy",
+    "page_count": 1,
+    "storage_path": "vectorless",
+    "department": "HR Policy"
+  },
+  {
+    "filename": "Employee Handbook 2025.pdf",
+    "doc_type": "Employee Handbook",
+    "page_count": 2,
+    "storage_path": "vectorless",
+    "department": "Employee Handbook"
+  },
+  {
+    "filename": "Leave Policy 2025.pdf",
+    "doc_type": "Leave Policy",
+    "page_count": 1,
+    "storage_path": "vectorless",
+    "department": "Leave Policy"
+  },
+  {
+    "filename": "Standard Operating Procedure .pdf",
+    "doc_type": "SOP Document",
+    "page_count": 8,
+    "storage_path": "embedded",
+    "department": "SOP Document"
+  },
+  {
+    "filename": "Travel Policy 2025.pdf",
+    "doc_type": "Travel Policy",
+    "page_count": 1,
+    "storage_path": "vectorless",
+    "department": "Travel Policy"
+  }
+]

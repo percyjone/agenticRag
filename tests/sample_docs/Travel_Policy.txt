@@ -1,0 +1,35 @@
+Travel Policy
+Effective Date: January 1, 2025
+Version: 1.0
+Department: Administration
+
+1. Travel Booking
+   1.1 All business travel must be booked through the authorized travel portal.
+   1.2 Economy class is mandatory for domestic flights under 4 hours.
+   1.3 Business class is permitted for international flights exceeding 6 hours.
+   1.4 Train travel: First class is permitted for journeys over 4 hours.
+
+2. Accommodation
+   2.1 Standard hotel budget: $150/night for domestic, $250/night for international.
+   2.2 Hotels must be booked from the approved vendor list.
+   2.3 Check-in time is after 2 PM, check-out before 12 PM.
+
+3. Per Diem Allowance
+   3.1 Domestic travel: $50/day for meals and incidentals.
+   3.2 International travel: $75/day for meals and incidentals.
+   3.3 No per diem for single-day trips.
+
+4. Reimbursement Process
+   4.1 Submit expense report within 7 business days of trip completion.
+   4.2 Attach all original receipts for expenses above $25.
+   4.3 Reimbursement is processed within 15 business days.
+   4.4 Currency conversion uses the company's standard exchange rate.
+
+5. Travel Insurance
+   5.1 All international travelers are covered under the corporate travel insurance policy.
+   5.2 Domestic travel insurance is provided for overnight trips.
+
+6. Prohibited Expenses
+   6.1 Alcoholic beverages are not reimbursable.
+   6.2 Personal entertainment (movies, spa, etc.) is not reimbursable.
+   6.3 Mini-bar charges are not reimbursable.

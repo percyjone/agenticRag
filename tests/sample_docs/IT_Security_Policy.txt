@@ -1,0 +1,39 @@
+IT Security Policy
+Effective Date: January 1, 2025
+Version: 2.1
+Department: IT
+
+1. Password Policy
+   1.1 Passwords must be at least 12 characters long.
+   1.2 Passwords must contain uppercase, lowercase, number, and special character.
+   1.3 Password change required every 90 days.
+   1.4 Cannot reuse last 5 passwords.
+   1.5 Two-factor authentication (2FA) is mandatory for all systems.
+
+2. Data Classification
+   2.1 Public: Information that can be freely shared externally.
+   2.2 Internal: Information for internal use only.
+   2.3 Confidential: Sensitive business information. Access on need-to-know basis.
+   2.4 Restricted: Highly sensitive data. Strict access control and encryption required.
+
+3. Device Security
+   3.1 All company devices must have disk encryption enabled.
+   3.2 Automatic screen lock after 5 minutes of inactivity.
+   3.3 Company devices must run approved antivirus software.
+   3.4 Personal devices accessing company data must be enrolled in MDM.
+
+4. Network Security
+   4.1 Company VPN must be used when accessing company resources remotely.
+   4.2 Guest Wi-Fi is separate from corporate network.
+   4.3 All network traffic is monitored for security threats.
+
+5. Incident Response
+   5.1 Report security incidents to IT immediately.
+   5.2 Do not attempt to contain incidents unless trained to do so.
+   5.3 IT will acknowledge incidents within 1 hour during business hours.
+
+6. Prohibited Actions
+   6.1 Sharing passwords with anyone, including IT staff.
+   6.2 Installing unauthorized software on company devices.
+   6.3 Connecting unauthorized devices to the company network.
+   6.4 Accessing company data from public/unsecured Wi-Fi without VPN.
